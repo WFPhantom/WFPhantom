@@ -1,3 +1,3 @@
-👋 Hello there, I'm WFPhantom :)
+Moving my projects away from GitHub - https://git.wfphantom.dev/Phantom
 
-👨‍💻 I do Minecraft mods and random stuff
+Going to keep this account for making issues/PRs
